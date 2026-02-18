@@ -1,6 +1,6 @@
 # Vitor Justen
 
-## Confira meu  [Portfolio](vitor-justen.vercel.app)
+## Confira meu  [Portfolio](https://vitor-justen.vercel.app)
 
 🎯 Desenvolvedor apaixonado por tecnologia, inovação e construção de soluções escaláveis.  
 💻 Foco em desenvolvimento Full Stack.  
@@ -11,7 +11,7 @@
 ## 📫 Contato
 
 [![Gmail](https://img.shields.io/badge/-Gmail-red?style=flat-square&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=vitorjusten22@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](www.linkedin.com/in/vitor-justen-2423a72b7)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/vitor-justen-2423a72b7)
 
 ---
 
